@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "obsidian": {
+      "command": "node",
+      "args": ["dist/index.js", "/path/to/your/obsidian/vault"]
+    }
+  }
+}
