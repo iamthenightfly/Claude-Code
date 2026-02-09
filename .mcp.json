@@ -2,7 +2,7 @@
   "mcpServers": {
     "obsidian": {
       "command": "node",
-      "args": ["dist/index.js", "/path/to/your/obsidian/vault"]
+      "args": ["dist/index.js", "/iCloud Drive/Documents/Ob_Vault"]
     }
   }
 }
